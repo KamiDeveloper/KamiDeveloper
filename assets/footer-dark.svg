@@ -49,15 +49,15 @@
     <!-- Top Invitation Row -->
     <g transform="translate(64 92)">
       <text x="0" y="0" class="t" font-size="38" font-weight="700" letter-spacing="-0.04em" fill="#ffffff">Let&#x2019;s build something <tspan fill="#a371ff" font-style="italic">useful.</tspan></text>
-      <text x="0" y="30" class="t" font-size="15.5" fill="#9a9aa6">Work directly with Jorge Medrano — from the first conversation to launch.</text>
+      <text x="0" y="30" class="t" font-size="15.5" fill="#9a9aa6">Explore live demos &amp; case studies at kamidev.work  ·  contact@kamidev.work</text>
     </g>
 
-    <!-- Right Contact CTA Pill -->
-    <g transform="translate(862 72)">
-      <rect width="274" height="48" rx="12" fill="#ffffff" />
+    <!-- Right Portfolio CTA Pill -->
+    <g transform="translate(880 72)">
+      <rect width="256" height="48" rx="12" fill="#ffffff" />
       <circle cx="22" cy="24" r="4" fill="#8748f4" />
-      <text x="36" y="29" class="t" font-size="14" font-weight="650" letter-spacing="-0.015em" fill="#050505">contact@kamidev.work</text>
-      <path d="M 245 29 L 254 20 M 247 20 L 254 20 L 254 27" stroke="#8748f4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+      <text x="36" y="29" class="t" font-size="14.5" font-weight="650" letter-spacing="-0.015em" fill="#050505">Explore kamidev.work</text>
+      <path d="M 227 29 L 236 20 M 229 20 L 236 20 L 236 27" stroke="#8748f4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
     </g>
 
     <line x1="64" y1="152" x2="1136" y2="152" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />

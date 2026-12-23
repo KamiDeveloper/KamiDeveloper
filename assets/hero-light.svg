@@ -77,10 +77,10 @@
     <text x="546" y="30" class="t" font-size="11.5" font-weight="500" fill="#9a9aa6">Approach</text>
     <text x="626" y="30" class="t" font-size="11.5" font-weight="500" fill="#9a9aa6">About</text>
     <!-- Navbar White CTA Pill -->
-    <rect x="706" y="10" width="186" height="32" rx="9" fill="#ffffff" />
-    <circle class="pulse" cx="722" cy="26" r="3.5" fill="#8748f4" />
-    <text x="733" y="30" class="t" font-size="11.5" font-weight="650" letter-spacing="-0.01em" fill="#050505">Open for projects</text>
-    <path d="M 870 29 L 877 22 M 871 22 L 877 22 L 877 28" stroke="#050505" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="722" y="10" width="170" height="32" rx="9" fill="#ffffff" />
+    <circle class="pulse" cx="738" cy="26" r="3.5" fill="#8748f4" />
+    <text x="749" y="30" class="t" font-size="12" font-weight="650" letter-spacing="-0.01em" fill="#050505">kamidev.work</text>
+    <path d="M 869 29 L 876 22 M 870 22 L 876 22 L 876 28" stroke="#8748f4" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
 
     <!-- Left Editorial Column -->
     <g transform="translate(64 108)">
@@ -125,7 +125,8 @@
       <line x1="24" y1="256" x2="308" y2="256" stroke="#e3e1eb" stroke-width="1" />
 
       <!-- Card Footer Metadata -->
-      <text x="24" y="278" class="m" font-size="11" fill="#5e5e68">@KamiDeveloper  ·  contact@kamidev.work</text>
+      <text x="24" y="278" class="m" font-size="11" font-weight="600" fill="#8748f4">kamidev.work</text>
+      <text x="118" y="278" class="m" font-size="11" fill="#5e5e68">·  contact@kamidev.work</text>
     </g>
   </g>
 

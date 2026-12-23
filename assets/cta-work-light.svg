@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="162" height="42" viewBox="0 0 162 42" fill="none" role="img" aria-label="Selected work">
-  <rect x="0.75" y="0.75" width="160.5" height="40.5" rx="11" fill="#ffffff" stroke="#d8d6e2" stroke-width="1.2" />
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="42" viewBox="0 0 160 42" fill="none" role="img" aria-label="Selected work">
+  <rect x="0.75" y="0.75" width="158.5" height="40.5" rx="11" fill="#ffffff" stroke="#d8d6e2" stroke-width="1.2" />
   
   <text x="18" y="25.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="-0.015em" fill="#121218">Selected work</text>
-  <path d="M 137 16 L 137 26 M 132.5 22 L 137 26.5 L 141.5 22" stroke="#642fbc" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 135 16 L 135 26 M 130.5 22 L 135 26.5 L 139.5 22" stroke="#642fbc" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
 </svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="222" height="42" viewBox="0 0 222 42" fill="none" role="img" aria-label="Explore kamidev.work">
+  <rect x="0.75" y="0.75" width="220.5" height="40.5" rx="11" fill="#f6f7fa" stroke="#f6f7fa" stroke-width="1.2" />
+  <circle cx="19" cy="21" r="3.5" fill="#8748f4" />
+  <text x="31" y="25.5" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="-0.015em" fill="#050505">Explore kamidev.work</text>
+  <path d="M 193 25 L 201 17 M 194.5 17 L 201 17 L 201 23.5" stroke="#8748f4" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

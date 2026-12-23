@@ -5,18 +5,27 @@
 <!-- ======================================================================= -->
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img src="./assets/hero-dark.svg" alt="KamiDev — Jorge Medrano, Independent Software Engineer. I design and build custom software around your business." width="100%" />
-  </picture>
+  <a href="https://kamidev.work">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+      <img src="./assets/hero-dark.svg" alt="KamiDev — Jorge Medrano, Independent Software Engineer. Visit kamidev.work." width="100%" />
+    </picture>
+  </a>
 </div>
 
 <br />
 
 <!-- Primary Action Bar -->
 <div align="center">
-  <a href="mailto:contact@kamidev.work?subject=Project%20inquiry%20via%20GitHub">
+  <a href="https://kamidev.work">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-portfolio-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/cta-portfolio-light.svg" />
+      <img src="./assets/cta-portfolio-dark.svg" alt="Explore kamidev.work" height="42" />
+    </picture>
+  </a>
+  <a href="https://kamidev.work/contact">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-discuss-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/cta-discuss-light.svg" />
@@ -30,13 +39,6 @@
       <img src="./assets/cta-work-dark.svg" alt="Selected work" height="42" />
     </picture>
   </a>
-  <a href="#behind-kamidev">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-about-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/cta-about-light.svg" />
-      <img src="./assets/cta-about-dark.svg" alt="Behind KamiDev" height="42" />
-    </picture>
-  </a>
   <a href="mailto:contact@kamidev.work">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/cta-email-dark.svg" />
@@ -44,10 +46,6 @@
       <img src="./assets/cta-email-dark.svg" alt="contact@kamidev.work" height="42" />
     </picture>
   </a>
-  <!-- Ready to enable once live:
-  <a href="https://kamidev.work">Portfolio ↗</a>
-  <a href="https://linkedin.com/in/YOUR_HANDLE">LinkedIn ↗</a>
-  -->
 </div>
 
 <br />
@@ -55,13 +53,13 @@
 <!-- Editorial Opening Statement -->
 <div align="center">
   <p>
-    <strong>Hi, I'm Jorge Medrano</strong> — the designer and software engineer behind <strong>KamiDev</strong>.<br />
+    <strong>Hi, I'm Jorge Medrano</strong> — the designer and software engineer behind <strong><a href="https://kamidev.work">KamiDev</a></strong>.<br />
     I started in graphic design and still notice the space between two letters. What drew me into software engineering<br />
     was wanting to build everything that happens <em>after</em> someone clicks a button.
   </p>
   <p>
     <sub>
-      Work directly with me from our first conversation to launch — connecting clear interfaces, resilient backends, applied AI, and native systems into software your team can run on.
+      Explore interactive previews, full case studies, and the project planner at <strong><a href="https://kamidev.work">kamidev.work ↗</a></strong> — or work directly with me from our first conversation to launch.
     </sub>
   </p>
 </div>
@@ -97,7 +95,8 @@
       <td width="50%" valign="top">
         <p>
           <sub><strong>01 · CONVERSATIONAL AI &amp; QUALIFICATION</strong></sub><br />
-          <strong>KChatB</strong> &nbsp;<code>Own Product</code> &nbsp;<code>In Real Operations</code>
+          <strong><a href="https://kamidev.work/work/kchatb">KChatB ↗</a></strong><br />
+          <code>Own Product</code> &nbsp;<code>In Real Operations</code>
         </p>
         <p>
           <em>A conversation can move forward — even before your team takes over.</em>
@@ -121,7 +120,8 @@
       <td width="50%" valign="top">
         <p>
           <sub><strong>02 · BRAND, BOOKING &amp; TEAM OPERATIONS</strong></sub><br />
-          <strong>Golden Barber</strong> &nbsp;<code>Client Project</code> &nbsp;<code>In Real Operations</code>
+          <strong><a href="https://kamidev.work/work/golden-barber">Golden Barber ↗</a></strong><br />
+          <code>Client Project</code> &nbsp;<code>In Real Operations</code>
         </p>
         <p>
           <em>From finding a barber to a booking the team can actually manage.</em>
@@ -147,7 +147,8 @@
       <td width="50%" valign="top">
         <p>
           <sub><strong>03 · PORTALS &amp; AUDITABLE ACCOUNTING</strong></sub><br />
-          <strong>Gescon v1.5</strong> &nbsp;<code>Own Product</code> &nbsp;<code>In Real Operations</code>
+          <strong><a href="https://kamidev.work/work/gescon">Gescon v1.5 ↗</a></strong><br />
+          <code>Own Product</code> &nbsp;<code>In Real Operations</code>
         </p>
         <p>
           <em>Building operations, with a clear place for every role.</em>
@@ -171,7 +172,8 @@
       <td width="50%" valign="top">
         <p>
           <sub><strong>04 · NATIVE SYSTEMS &amp; ARCADE HARDWARE</strong></sub><br />
-          <strong>KArcadeRuntime T8</strong> &nbsp;<code>Native Runtime</code> &nbsp;<code>In Validation</code>
+          <strong><a href="https://kamidev.work/work/karcade-runtime-t8">KArcadeRuntime T8 ↗</a></strong><br />
+          <code>Native Runtime</code> &nbsp;<code>Field Validation Pending</code>
         </p>
         <p>
           <em>Run a two-player arcade cabinet completely offline.</em>
@@ -197,7 +199,8 @@
       <td colspan="2" valign="top">
         <p>
           <sub><strong>05 · MOBILE-FIRST PRODUCT &amp; DAILY HABITS</strong></sub><br />
-          <strong>Kheal</strong> &nbsp;<code>Own Product</code> &nbsp;<code>Functional MVP / Pre-MLP</code>
+          <strong><a href="https://kamidev.work/work/kheal">Kheal ↗</a></strong><br />
+          <code>Own Product</code> &nbsp;<code>Functional MVP / Pre-MLP</code>
         </p>
         <p>
           <em>A daily next step that feels possible to return to.</em>
@@ -235,7 +238,7 @@
     </thead>
     <tbody>
       <tr>
-        <td><strong>EBEJUS</strong></td>
+        <td><strong><a href="https://kamidev.work/work/ebejus">EBEJUS ↗</a></strong></td>
         <td><sub>Institutional Web</sub></td>
         <td>Public platform for emotional wellbeing, inclusive education, and social justice — orientation &amp; workshop paths, Leaflet map, ISR Facebook feed, WCAG AA.</td>
         <td><code>Next.js 16</code> · <code>GSAP</code> · <code>Leaflet</code> · <code>Vitest</code></td>
@@ -291,6 +294,10 @@
     </tbody>
   </table>
 </details>
+
+<p align="right">
+  <sub>See interactive previews &amp; full case studies at <strong><a href="https://kamidev.work/work">kamidev.work/work ↗</a></strong></sub>
+</p>
 
 <br />
 
@@ -443,7 +450,7 @@
           At nineteen, I picked up Lua to tweak a <em>Pump It Up</em> PC simulator. Seeing a few lines of code change what happened on screen pulled me into software. Soon after, I built an appointment booking system for the psychologists at <strong>CEPROSI</strong> — and they used it for years. Years later, I added <em>"Dev"</em> and gave my work a name: <strong>KamiDev</strong>.
         </p>
         <p>
-          <sub>Today, I'm building KamiDev into a software company that teams around the world can count on — whether shipping custom products, deploying KChatB or Gescon, or stepping in alongside an existing team.</sub>
+          <sub>Today, I'm building KamiDev into a software company that teams around the world can count on — whether shipping custom products, deploying KChatB or Gescon, or stepping in alongside an existing team. <a href="https://kamidev.work/about"><strong>Read the full story (and play the arcade) at kamidev.work/about ↗</strong></a></sub>
         </p>
       </td>
       <td width="38%" valign="top">
@@ -451,7 +458,7 @@
         <p>
           <strong>Name:</strong> Jorge Medrano <em>(Kami)</em><br />
           <strong>Brand:</strong> KamiDev<br />
-          <strong>Focus:</strong> Custom Software, Applied AI &amp; Native Systems<br />
+          <strong>Portfolio:</strong> <a href="https://kamidev.work"><strong>kamidev.work ↗</strong></a><br />
           <strong>Direct Email:</strong> <a href="mailto:contact@kamidev.work">contact@kamidev.work</a>
         </p>
         <p><sub><strong>LANGUAGES</strong></sub></p>
@@ -484,20 +491,26 @@
 <!-- ======================================================================= -->
 
 <div align="center">
-  <a href="mailto:contact@kamidev.work?subject=Let's%20build%20something%20useful">
+  <a href="https://kamidev.work">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-      <img src="./assets/footer-dark.svg" alt="Let's build something useful — Work directly with Jorge Medrano — contact@kamidev.work" width="100%" />
+      <img src="./assets/footer-dark.svg" alt="Let's build something useful — Explore kamidev.work — contact@kamidev.work" width="100%" />
     </picture>
   </a>
 </div>
 
 <div align="center">
   <sub>
-    <a href="mailto:contact@kamidev.work">contact@kamidev.work</a>
+    <strong><a href="https://kamidev.work">kamidev.work ↗</a></strong>
     &nbsp;·&nbsp;
-    <a href="https://github.com/KamiDeveloper">GitHub @KamiDeveloper</a>
+    <a href="https://kamidev.work/work">Work</a>
+    &nbsp;·&nbsp;
+    <a href="https://kamidev.work/about">About</a>
+    &nbsp;·&nbsp;
+    <a href="https://kamidev.work/contact">Contact</a>
+    &nbsp;·&nbsp;
+    <a href="mailto:contact@kamidev.work">contact@kamidev.work</a>
     &nbsp;·&nbsp;
     <a href="#top">Back to top ↑</a>
   </sub>

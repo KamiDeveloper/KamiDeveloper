@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="116" viewBox="0 0 1200 116" fill="none" role="img" aria-label="KamiDev filament convergence divider">
+  <title>KamiDev — From complex workflows to one clear system</title>
+  <style>
+    .sheen { animation: fsheen 5.5s linear infinite; }
+    @keyframes fsheen {
+      0% { transform: translateX(-420px); }
+      100% { transform: translateX(1240px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sheen { animation: none; opacity: 0.45; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="fil-grad-light" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7439e9" stop-opacity="0" />
+      <stop offset="16%" stop-color="#9e74f7" stop-opacity="0.7" />
+      <stop offset="38%" stop-color="#7133ef" />
+      <stop offset="50%" stop-color="#8748f4" />
+      <stop offset="62%" stop-color="#7133ef" />
+      <stop offset="84%" stop-color="#9e74f7" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#7439e9" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="iso-halo-light" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#8748f4" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#8748f4" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <g fill="none">
+    <path d="M -10 11.0 C 240 89.0 410 43.0 560 54.0 L 640 54.0 C 790 73.0 960 27.0 1210 105.0" stroke="url(#fil-grad-light)" stroke-width="1.35" stroke-opacity="0.85" />
+    <path d="M -10 14.5 C 240 86.7 410 44.1 560 54.3 L 640 54.3 C 790 71.9 960 29.3 1210 101.5" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 18.0 C 240 84.4 410 45.2 560 54.6 L 640 54.6 C 790 70.8 960 31.6 1210 98.0" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 21.4 C 240 82.1 410 46.3 560 54.9 L 640 54.9 C 790 69.7 960 33.9 1210 94.6" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 24.9 C 240 79.8 410 47.4 560 55.2 L 640 55.2 C 790 68.6 960 36.2 1210 91.1" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 28.4 C 240 77.5 410 48.6 560 55.5 L 640 55.5 C 790 67.4 960 38.5 1210 87.6" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 31.9 C 240 75.2 410 49.7 560 55.8 L 640 55.8 C 790 66.3 960 40.8 1210 84.1" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 35.4 C 240 72.9 410 50.8 560 56.1 L 640 56.1 C 790 65.2 960 43.1 1210 80.6" stroke="url(#fil-grad-light)" stroke-width="1.35" stroke-opacity="0.85" />
+    <path d="M -10 38.9 C 240 70.6 410 51.9 560 56.4 L 640 56.4 C 790 64.1 960 45.4 1210 77.1" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 42.3 C 240 68.3 410 53.0 560 56.7 L 640 56.7 C 790 63.0 960 47.7 1210 73.7" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 45.8 C 240 66.0 410 54.1 560 57.0 L 640 57.0 C 790 61.9 960 50.0 1210 70.2" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 49.3 C 240 63.7 410 55.2 560 57.3 L 640 57.3 C 790 60.8 960 52.3 1210 66.7" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 52.8 C 240 61.4 410 56.3 560 57.6 L 640 57.6 C 790 59.7 960 54.6 1210 63.2" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 56.3 C 240 59.1 410 57.4 560 57.9 L 640 57.9 C 790 58.6 960 56.9 1210 59.7" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 59.7 C 240 56.9 410 58.6 560 58.1 L 640 58.1 C 790 57.4 960 59.1 1210 56.3" stroke="url(#fil-grad-light)" stroke-width="1.35" stroke-opacity="0.85" />
+    <path d="M -10 63.2 C 240 54.6 410 59.7 560 58.4 L 640 58.4 C 790 56.3 960 61.4 1210 52.8" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 66.7 C 240 52.3 410 60.8 560 58.7 L 640 58.7 C 790 55.2 960 63.7 1210 49.3" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 70.2 C 240 50.0 410 61.9 560 59.0 L 640 59.0 C 790 54.1 960 66.0 1210 45.8" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 73.7 C 240 47.7 410 63.0 560 59.3 L 640 59.3 C 790 53.0 960 68.3 1210 42.3" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 77.1 C 240 45.4 410 64.1 560 59.6 L 640 59.6 C 790 51.9 960 70.6 1210 38.9" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 80.6 C 240 43.1 410 65.2 560 59.9 L 640 59.9 C 790 50.8 960 72.9 1210 35.4" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 84.1 C 240 40.8 410 66.3 560 60.2 L 640 60.2 C 790 49.7 960 75.2 1210 31.9" stroke="url(#fil-grad-light)" stroke-width="1.35" stroke-opacity="0.85" />
+    <path d="M -10 87.6 C 240 38.5 410 67.4 560 60.5 L 640 60.5 C 790 48.6 960 77.5 1210 28.4" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 91.1 C 240 36.2 410 68.6 560 60.8 L 640 60.8 C 790 47.4 960 79.8 1210 24.9" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 94.6 C 240 33.9 410 69.7 560 61.1 L 640 61.1 C 790 46.3 960 82.1 1210 21.4" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 98.0 C 240 31.6 410 70.8 560 61.4 L 640 61.4 C 790 45.2 960 84.4 1210 18.0" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 101.5 C 240 29.3 410 71.9 560 61.7 L 640 61.7 C 790 44.1 960 86.7 1210 14.5" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+    <path d="M -10 105.0 C 240 27.0 410 73.0 560 62.0 L 640 62.0 C 790 43.0 960 89.0 1210 11.0" stroke="url(#fil-grad-light)" stroke-width="0.72" stroke-opacity="0.32" />
+  </g>
+
+  <!-- Centered KamiDev Isotype Medallion -->
+  <circle cx="600" cy="58" r="46" fill="url(#iso-halo-light)" />
+  <rect x="571" y="29" width="58" height="58" rx="15" fill="#050505" stroke="#221a35" stroke-width="1.2" />
+  <g transform="translate(584 44) scale(0.158)">
+    <path d="M20.444,0l74.676,77.003l-95.12,99.059l54.231,0l92.322,-97.198l-74.568,-78.864l-51.541,0Z" fill="#f6f7fa" />
+    <path d="M94.851,0l74.138,79.028l-75.106,78.481l15.979,18.115l49.604,0l-23.403,-25.887l66.606,-69.724l-76.182,-80.013l-31.635,0Z" fill="#8748f4" />
+  </g>
+</svg>

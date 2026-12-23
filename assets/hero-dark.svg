@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" fill="none" role="img" aria-label="KamiDev — Jorge Medrano, Independent Software Engineer">
+  <title>KamiDev — Jorge Medrano, Independent Software Engineer</title>
+  <style>
+    .t { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .m { font-family: 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, monospace; }
+    .pulse { animation: kpulse 3.2s ease-in-out infinite; }
+    .float-glow { animation: kglow 7s ease-in-out infinite alternate; }
+    @keyframes kpulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes kglow {
+      0% { opacity: 0.75; }
+      100% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .float-glow { animation: none; }
+    }
+  </style>
+  <defs>
+    <clipPath id="hero-clip-dark">
+      <rect x="0.5" y="0.5" width="1199" height="429" rx="20" />
+    </clipPath>
+    <radialGradient id="hero-glow-dark" cx="82%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#8748f4" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#8748f4" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#8748f4" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-line-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8748f4" />
+      <stop offset="65%" stop-color="#b990ff" />
+      <stop offset="100%" stop-color="#8748f4" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#hero-clip-dark)">
+    <!-- Base Surface -->
+    <rect width="1200" height="430" fill="#08080b" />
+    <rect class="float-glow" width="1200" height="430" fill="url(#hero-glow-dark)" />
+
+    <!-- Subtle Contour Filaments -->
+    <g fill="none">
+      <path d="M 650 60 C 830 -40 980 470 1230 110" stroke="#8748f4" stroke-opacity="0.28" stroke-width="1.2" />
+      <path d="M 650 79 C 830 -14 980 454 1230 128" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 98 C 830 12 980 438 1230 146" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 117 C 830 38 980 422 1230 164" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 136 C 830 64 980 406 1230 182" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 155 C 830 90 980 390 1230 200" stroke="#8748f4" stroke-opacity="0.28" stroke-width="1.2" />
+      <path d="M 650 174 C 830 116 980 374 1230 218" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 193 C 830 142 980 358 1230 236" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 212 C 830 168 980 342 1230 254" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 231 C 830 194 980 326 1230 272" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 250 C 830 220 980 310 1230 290" stroke="#8748f4" stroke-opacity="0.28" stroke-width="1.2" />
+      <path d="M 650 269 C 830 246 980 294 1230 308" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 288 C 830 272 980 278 1230 326" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 307 C 830 298 980 262 1230 344" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 326 C 830 324 980 246 1230 362" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 345 C 830 350 980 230 1230 380" stroke="#8748f4" stroke-opacity="0.28" stroke-width="1.2" />
+      <path d="M 650 364 C 830 376 980 214 1230 398" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+      <path d="M 650 383 C 830 402 980 198 1230 416" stroke="#8748f4" stroke-opacity="0.14" stroke-width="0.75" />
+    </g>
+
+    <!-- Watermark Isotype -->
+    <g transform="translate(880 78) scale(1.68)" opacity="0.055">
+      <path d="M20.444,0l74.676,77.003l-95.12,99.059l54.231,0l92.322,-97.198l-74.568,-78.864l-51.541,0Z" fill="#f6f7fa" />
+      <path d="M94.851,0l74.138,79.028l-75.106,78.481l15.979,18.115l49.604,0l-23.403,-25.887l66.606,-69.724l-76.182,-80.013l-31.635,0Z" fill="#8748f4" />
+    </g>
+
+    <!-- Signature Concave-Corner Top Navbar (kd-nav) -->
+    <path d="M 270 0 Q 290 0 290 20 L 290 34 Q 290 52 308 52 L 892 52 Q 910 52 910 34 L 910 20 Q 910 0 930 0 Z" fill="#050505" />
+    <g transform="translate(314 14) scale(0.132)">
+      <path d="M20.444,0l74.676,77.003l-95.12,99.059l54.231,0l92.322,-97.198l-74.568,-78.864l-51.541,0Z" fill="#f6f7fa" />
+      <path d="M94.851,0l74.138,79.028l-75.106,78.481l15.979,18.115l49.604,0l-23.403,-25.887l66.606,-69.724l-76.182,-80.013l-31.635,0Z" fill="#8748f4" />
+    </g>
+    <text x="348" y="31" class="t" font-size="16" font-weight="700" letter-spacing="-0.03em" fill="#f6f7fa">Kami<tspan fill="#8748f4">Dev</tspan></text>
+    <text x="488" y="30" class="t" font-size="11.5" font-weight="500" fill="#9a9aa6">Work</text>
+    <text x="546" y="30" class="t" font-size="11.5" font-weight="500" fill="#9a9aa6">Approach</text>
+    <text x="626" y="30" class="t" font-size="11.5" font-weight="500" fill="#9a9aa6">About</text>
+    <!-- Navbar White CTA Pill -->
+    <rect x="706" y="10" width="186" height="32" rx="9" fill="#ffffff" />
+    <circle class="pulse" cx="722" cy="26" r="3.5" fill="#8748f4" />
+    <text x="733" y="30" class="t" font-size="11.5" font-weight="650" letter-spacing="-0.01em" fill="#050505">Open for projects</text>
+    <path d="M 870 29 L 877 22 M 871 22 L 877 22 L 877 28" stroke="#050505" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Left Editorial Column -->
+    <g transform="translate(64 108)">
+      <circle cx="4" cy="6" r="4" fill="#8748f4" />
+      <text x="18" y="10" class="m" font-size="11.5" font-weight="600" letter-spacing="0.14em" fill="#9f9ea9">JORGE MEDRANO (KAMI)  ·  INDEPENDENT SOFTWARE ENGINEER</text>
+
+      <text x="0" y="72" class="t" font-size="52" font-weight="700" letter-spacing="-0.042em" fill="#f6f7fa">I design and build</text>
+      <text x="0" y="128" class="t" font-size="52" font-weight="700" letter-spacing="-0.042em" fill="#f6f7fa"><tspan fill="#8748f4">custom</tspan> software</text>
+      <text x="0" y="184" class="t" font-size="52" font-weight="700" letter-spacing="-0.042em" fill="#f6f7fa">around your business<tspan fill="#8748f4">.</tspan></text>
+
+      <rect x="0" y="210" width="180" height="2" rx="1" fill="url(#accent-line-dark)" />
+
+      <text x="0" y="244" class="t" font-size="16" font-weight="400" fill="#9f9ea9">Interfaces, full-stack systems, applied AI &amp; native Windows runtimes —</text>
+      <text x="0" y="268" class="t" font-size="16" font-weight="400" fill="#9f9ea9">one designer and engineer responsible from the first sketch to launch.</text>
+    </g>
+
+    <!-- Right Identity & Discipline Card -->
+    <g transform="translate(808 92)">
+      <rect width="332" height="292" rx="16" fill="#101016" stroke="#24242f" stroke-width="1" />
+      <text x="24" y="34" class="m" font-size="11.5" font-weight="600" letter-spacing="0.14em" fill="#8748f4">DISCIPLINES  ·  KAMIDEV</text>
+      <line x1="24" y1="50" x2="308" y2="50" stroke="#24242f" stroke-width="1" />
+
+      <!-- Row 01 -->
+      <text x="24" y="84" class="m" font-size="12" font-weight="600" fill="#8748f4">01</text>
+      <text x="54" y="84" class="t" font-size="15" font-weight="650" fill="#f6f7fa">Interface &amp; Product Design</text>
+      <text x="54" y="104" class="t" font-size="13" fill="#9f9ea9">Typography, flows &amp; purposeful motion</text>
+
+      <line x1="24" y1="122" x2="308" y2="122" stroke="#24242f" stroke-width="1" stroke-dasharray="2 3" />
+
+      <!-- Row 02 -->
+      <text x="24" y="152" class="m" font-size="12" font-weight="600" fill="#8748f4">02</text>
+      <text x="54" y="152" class="t" font-size="15" font-weight="650" fill="#f6f7fa">Full-Stack &amp; Native Systems</text>
+      <text x="54" y="172" class="t" font-size="13" fill="#9f9ea9">Next.js, Postgres, C++20, Rust &amp; offline</text>
+
+      <line x1="24" y1="190" x2="308" y2="190" stroke="#24242f" stroke-width="1" stroke-dasharray="2 3" />
+
+      <!-- Row 03 -->
+      <text x="24" y="220" class="m" font-size="12" font-weight="600" fill="#8748f4">03</text>
+      <text x="54" y="220" class="t" font-size="15" font-weight="650" fill="#f6f7fa">Applied AI Workflows</text>
+      <text x="54" y="240" class="t" font-size="13" fill="#9f9ea9">Validation, handoffs &amp; human control</text>
+
+      <line x1="24" y1="256" x2="308" y2="256" stroke="#24242f" stroke-width="1" />
+
+      <!-- Card Footer Metadata -->
+      <text x="24" y="278" class="m" font-size="11" fill="#9f9ea9">@KamiDeveloper  ·  contact@kamidev.work</text>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="0.5" y="0.5" width="1199" height="429" rx="20" stroke="#23232c" stroke-width="1" fill="none" />
+</svg>

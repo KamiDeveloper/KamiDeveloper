@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" fill="none" role="img" aria-label="Let's build something useful — contact@kamidev.work — KamiDev">
+  <title>Let's build something useful — KamiDev</title>
+  <style>
+    .t { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .m { font-family: 'SFMono-Regular', ui-monospace, 'Cascadia Code', Consolas, monospace; }
+    .sweep { animation: sheenMove 4.6s linear infinite; }
+    @keyframes sheenMove {
+      0% { transform: translateX(-460px); }
+      100% { transform: translateX(1320px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sweep { animation: none; transform: translateX(420px); }
+    }
+  </style>
+  <defs>
+    <clipPath id="ft-clip-light">
+      <path d="M 22 0.5 L 352 0.5 Q 372 0.5 372 19.5 Q 372 34 390 34 L 810 34 Q 828 34 828 19.5 Q 828 0.5 848 0.5 L 1178 0.5 Q 1199.5 0.5 1199.5 22 L 1199.5 298 Q 1199.5 319.5 1178 319.5 L 22 319.5 Q 0.5 319.5 0.5 298 L 0.5 22 Q 0.5 0.5 22 0.5 Z" />
+    </clipPath>
+    <linearGradient id="word-fade-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22" />
+      <stop offset="68%" stop-color="#ffffff" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.01" />
+    </linearGradient>
+    <linearGradient id="dev-fade-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8748f4" stop-opacity="0.50" />
+      <stop offset="72%" stop-color="#8748f4" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#8748f4" stop-opacity="0.02" />
+    </linearGradient>
+    <linearGradient id="sheen-band-light" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8748f4" stop-opacity="0" />
+      <stop offset="48%" stop-color="#8748f4" stop-opacity="0.72" />
+      <stop offset="66%" stop-color="#ffffff" stop-opacity="0.92" />
+      <stop offset="84%" stop-color="#8748f4" stop-opacity="0" />
+      <stop offset="100%" stop-color="#8748f4" stop-opacity="0" />
+    </linearGradient>
+    <mask id="sheen-mask-light" maskUnits="userSpaceOnUse" x="0" y="148" width="1200" height="172">
+      <g transform="translate(86 176) scale(0.70)">
+        <path d="M20.444,0l74.676,77.003l-95.12,99.059l54.231,0l92.322,-97.198l-74.568,-78.864l-51.541,0Z" fill="none" stroke="#ffffff" stroke-width="3.2" />
+        <path d="M94.851,0l74.138,79.028l-75.106,78.481l15.979,18.115l49.604,0l-23.403,-25.887l66.606,-69.724l-76.182,-80.013l-31.635,0Z" fill="none" stroke="#ffffff" stroke-width="3.2" />
+      </g>
+      <text x="260" y="292" class="t" font-size="146" font-weight="800" letter-spacing="-0.045em" fill="none" stroke="#ffffff" stroke-width="2.2">KamiDev</text>
+    </mask>
+  </defs>
+
+  <g clip-path="url(#ft-clip-light)">
+    <!-- Pure Obsidian Footer Surface -->
+    <rect width="1200" height="320" fill="#050505" />
+
+    <!-- Top Invitation Row -->
+    <g transform="translate(64 92)">
+      <text x="0" y="0" class="t" font-size="38" font-weight="700" letter-spacing="-0.04em" fill="#ffffff">Let&#x2019;s build something <tspan fill="#a371ff" font-style="italic">useful.</tspan></text>
+      <text x="0" y="30" class="t" font-size="15.5" fill="#9a9aa6">Work directly with Jorge Medrano — from the first conversation to launch.</text>
+    </g>
+
+    <!-- Right Contact CTA Pill -->
+    <g transform="translate(862 72)">
+      <rect width="274" height="48" rx="12" fill="#ffffff" />
+      <circle cx="22" cy="24" r="4" fill="#8748f4" />
+      <text x="36" y="29" class="t" font-size="14" font-weight="650" letter-spacing="-0.015em" fill="#050505">contact@kamidev.work</text>
+      <path d="M 245 29 L 254 20 M 247 20 L 254 20 L 254 27" stroke="#8748f4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <line x1="64" y1="152" x2="1136" y2="152" stroke="#ffffff" stroke-opacity="0.1" stroke-width="1" />
+
+    <!-- Monumental Faded Brand Mark (Isotype + Wordmark) -->
+    <g transform="translate(86 176) scale(0.70)">
+      <path d="M20.444,0l74.676,77.003l-95.12,99.059l54.231,0l92.322,-97.198l-74.568,-78.864l-51.541,0Z" fill="url(#word-fade-light)" />
+      <path d="M94.851,0l74.138,79.028l-75.106,78.481l15.979,18.115l49.604,0l-23.403,-25.887l66.606,-69.724l-76.182,-80.013l-31.635,0Z" fill="url(#dev-fade-light)" />
+    </g>
+    <text x="260" y="292" class="t" font-size="146" font-weight="800" letter-spacing="-0.045em" fill="url(#word-fade-light)">Kami<tspan fill="url(#dev-fade-light)">Dev</tspan></text>
+
+    <!-- Animated Sheen Outline Sweep (Zero-JS CSS recreation of sheen.js) -->
+    <g mask="url(#sheen-mask-light)">
+      <rect class="sweep" x="0" y="148" width="360" height="172" fill="url(#sheen-band-light)" />
+    </g>
+
+    <!-- Bottom Right Micro Copyright -->
+    <text x="1136" y="292" text-anchor="end" class="m" font-size="11.5" letter-spacing="0.08em" fill="#686774">© KAMIDEV  ·  JORGE MEDRANO</text>
+  </g>
+
+  <path d="M 22 0.5 L 352 0.5 Q 372 0.5 372 19.5 Q 372 34 390 34 L 810 34 Q 828 34 828 19.5 Q 828 0.5 848 0.5 L 1178 0.5 Q 1199.5 0.5 1199.5 22 L 1199.5 298 Q 1199.5 319.5 1178 319.5 L 22 319.5 Q 0.5 319.5 0.5 298 L 0.5 22 Q 0.5 0.5 22 0.5 Z" stroke="#050505" stroke-width="1" fill="none" />
+</svg>
